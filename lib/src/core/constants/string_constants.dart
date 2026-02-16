@@ -1,0 +1,34 @@
+class StringConstant {
+  static const String officerName = 'Officer Marcus';
+  static const String activePatrol = 'Active Patrol';
+  static const String zone = 'Zone 4';
+  static const String shiftStatus = 'SHIFT STATUS';
+  static const String onDuty = 'ON DUTY';
+  static const String shiftTime = '08:00 AM - 04:00 PM';
+  static const String placeName = 'North Gate Security Hub';
+  static const String assignedGuard = 'Officer Marcus';
+  static const String timeClockAttendance = 'Time Clock & Attendance';
+  static const String nextTask = 'NEXT TASK';
+  static const String dueNow = 'DUE NOW';
+  static const String northGateCheckpoint = 'North Gate Checkpoint';
+  static const String sectorBPerimeterFence = 'Sector B-Perimeter Fence';
+  static const String dispatchedTasks = 'Dispatched Tasks';
+  static const String newAlerts = '3 New Alerts';
+  static const String flashlight = 'Flashlight';
+  static const String statusOff = 'Status: Off';
+  static const String watchMode = 'Watch Mode';
+  static const String recording = '• Recording';
+  static const String reports = 'Reports';
+  static const String available = '10 Available';
+  static const String postOrders = 'Post Orders';
+  static const String emergencyProtocols = 'Emergency Protocols';
+  static const String emergencyContacts = 'Emergency Contacts';
+  static const String viewAll = 'View All';
+  static const String checkpoints = 'Checkpoints';
+  static const String nextMainGate = 'Next: Main Gate';
+  static const String holdToPanic = 'HOLD TO PANIC';
+  static const String dispatchesImmediateResponse = 'DISPATCHES IMMEDIATE RESPONSE';
+  static const String home = 'Home';
+  static const String schedule = 'Schedule';
+  static const String settings = 'Settings';
+}
